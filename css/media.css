@@ -1,0 +1,313 @@
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .header__nav {
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .header__nav-list {
+        gap: 20px;
+    }
+
+    .banner {
+        height: 600px;
+    }
+
+    .banner__title {
+        font-size: 70px;
+    }
+
+    .banner__text {
+        font-size: 35px;
+    }
+
+    .about__content {
+        padding: 60px 0 77px 0;
+    }
+
+    .catalog__cards {
+        padding: 77px 0 80px 0;
+    }
+
+    .catalog__cards-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+
+    .header__nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .header__nav-list {
+        gap: 15px;
+    }
+
+    .search-bar {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .banner {
+        height: 500px;
+    }
+
+    .banner__title {
+        font-size: 60px;
+    }
+
+    .banner__text {
+        font-size: 30px;
+    }
+
+    .banner__link-item {
+        width: 180px;
+        height: 45px;
+        line-height: 45px;
+        font-size: 16px;
+    }
+
+    .contacts__desc-content {
+        gap: 110px;
+    }
+
+
+    .about__content-desc {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about__content-img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .about__desc {
+        text-align: center;
+    }
+
+    .catalog__cards-card {
+        width: 100%;
+        max-width: 300px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+
+    .header__nav-list {
+        gap: 10px;
+    }
+
+    .text {
+        font-size: 14px;
+    }
+
+    .banner {
+        height: 400px;
+    }
+
+    .banner__title {
+        font-size: 50px;
+    }
+
+    .banner__text {
+        font-size: 25px;
+    }
+
+    .banner__link-item {
+        width: 150px;
+        height: 40px;
+        line-height: 40px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .about {
+        font-size: 32px;
+    }
+
+    .contacts__desc-content {
+        gap: 60px;
+    }
+
+    .about__content-text1,
+    .about__content-text2 {
+        font-size: 16px;
+    }
+
+    .catalog {
+        font-size: 32px;
+    }
+
+    .catalog__cards-card-link {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        max-width: 90%;
+    }
+
+    .header__nav {
+        padding: 15px 0;
+    }
+
+    .header__nav-logo img {
+        width: 120px;
+    }
+
+    .header__nav-list {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .search-bar {
+        max-width: 250px;
+    }
+
+    .search-input {
+        padding: 6px 15px;
+        font-size: 14px;
+    }
+
+    .search-button {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .banner {
+        height: 300px;
+    }
+
+    .banner__title {
+        font-size: 40px;
+    }
+
+    .banner__text {
+        font-size: 20px;
+    }
+
+    .banner__link-item {
+        width: 130px;
+        height: 35px;
+        font-size: 12px;
+    }
+
+    .about {
+        font-size: 28px;
+    }
+
+    .about__content-text1,
+    .about__content-text2 {
+        font-size: 14px;
+    }
+
+    .catalog {
+        font-size: 28px;
+    }
+
+    .catalog__cards-card {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .catalog__cards-card-link {
+        font-size: 18px;
+    }
+
+    .contacts {
+        font-size: 28px;
+    }
+
+    .contacts__desc-text,
+    .tell,
+    .mail {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 320px) {
+    .container {
+        max-width: 95%;
+    }
+
+    .header__nav-logo img {
+        width: 100px;
+    }
+
+    .text {
+        font-size: 12px;
+    }
+
+    .banner {
+        height: 250px;
+    }
+
+    .banner__title {
+        font-size: 30px;
+    }
+
+    .banner__text {
+        font-size: 18px;
+    }
+
+    .banner__link-item {
+        width: 120px;
+        height: 30px;
+        font-size: 10px;
+    }
+
+    .about {
+        font-size: 24px;
+    }
+
+    .about__content-text1,
+    .about__content-text2 {
+        font-size: 12px;
+    }
+
+    .catalog {
+        font-size: 24px;
+    }
+
+    .catalog__cards-card-link {
+        font-size: 16px;
+    }
+
+    .contacts {
+        font-size: 24px;
+    }
+
+    .contacts__desc-text,
+    .tell,
+    .mail {
+        font-size: 14px;
+    }
+
+    .footer__list {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .footer__desc {
+        font-size: 12px;
+    }
+}
